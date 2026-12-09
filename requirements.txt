@@ -1,0 +1,12 @@
+# 运行时依赖（Python 3.8+，树莓派 4B / 普通 Linux 或 Windows 均可安装）
+opencv-python>=4.5
+numpy>=1.21
+PyYAML>=5.4
+pyserial>=3.5
+
+# 测试
+pytest>=7.0
+
+# 可选：部署与遥控工具（不跑 tools/pi_ssh.py、pi_push.py、pc_sender.py 可不装）
+paramiko>=2.10
+pygame>=2.0

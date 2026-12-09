@@ -1,0 +1,45 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+.mypy_cache/
+.venv/
+venv/
+
+# 运行产物
+logs/
+*.log
+*.csv
+*.mp4
+*.avi
+*.mkv
+*.jpg
+*.jpeg
+*.png
+debug/
+frames/
+captures/
+
+# 本地配置与凭据
+.env
+.env.*
+PI_PASS
+*.pem
+*.key
+
+# 备份与临时文件
+*.bak
+*.bak.*
+*~
+*.swp
+.DS_Store
+Thumbs.db
+_local_*/
+backup_*/
+test_results/
+
+# 归档大文件（历史录像/旧工程按需自行获取）
+*.zip
+*.tar.gz
+*.7z
